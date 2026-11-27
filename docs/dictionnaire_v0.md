@@ -64,9 +64,9 @@ Column pattern: `<metric>_<unit>_full_<phase>`
 | `timetohsr_top3`, `timetosprint_top3` | Average of the 3 fastest times to reach HSR / sprint |
 
 ## 3. Assumptions (configurable parameters)
-| `MAX_SPEED_KMH` | 40 | Ceiling to remove tracking artefacts |
 | Parameter | Default | Reason |
 |---|---|---|
+| `MAX_SPEED_KMH` | 40 | Ceiling to remove tracking artefacts |
 | `EFFORT_MIN_DURATION_S` (HSR, sprint) | 1.0 s | Not found in glossary; common rule in the literature |
 | `MIN_MINUTES_PERFORMANCE` | 60 | Same filter as SkillCorner |
 
